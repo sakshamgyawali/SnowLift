@@ -1,5 +1,4 @@
-SnowLift AI - Intelligent Study Companion
-==================================================
+SnowLift AI : Intelligent Study Companion
 
 1. OVERVIEW
    SnowLift AI is a browser-based, offline-first study web application.
@@ -41,4 +40,4 @@ SnowLift AI - Intelligent Study Companion
    Works on Chrome, Firefox, Edge, Safari (Desktop & Mobile).
 
 Built with simple Vanilla HTML/CSS/JS.
-Happy Studying!
+
